@@ -1,0 +1,57 @@
+int main() {
+
+    // ===== BASIC TYPES =====
+    int a;
+    int b;
+    float x;
+    double y;
+    char name[20];
+    bool flag;
+
+    // ===== VALID ASSIGNMENTS =====
+    a = 10;
+    b = 20;
+    x = 5.5;
+    y = 15.75;
+    flag = true;
+
+    // ===== EXPRESSIONS =====
+    a = a + b;
+    x = x * 2;
+    y = y + x;
+
+    // ===== ARRAY DECLARATION =====
+    int arr[5];
+    arr[0] = 1;
+    arr[1] = 2;
+    arr[2] = 3;
+
+    a = arr[1];
+
+    // ===== STRING =====
+    name = "compiler";
+
+    // ===== TYPE ERRORS =====
+    a = "hello";        // char → int ❌
+    x = true;           // bool → float ❌
+
+    // ===== SEMANTIC ERRORS =====
+    c = 100;            // undeclared
+    d = a + e;          // d, e undeclared
+
+    // ===== DUPLICATE =====
+    int a;
+    float x;
+
+    // ===== MORE EXPRESSIONS =====
+    b = a + arr[2];
+    y = x + z;          // z undeclared
+
+    // ===== SYNTAX ERROR =====
+    a = 50              // missing semicolon
+
+    // ===== LEXICAL ERROR =====
+    @invalid
+
+    return a;
+}
